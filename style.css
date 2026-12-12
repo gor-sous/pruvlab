@@ -542,3 +542,6 @@ footer li a:hover{color:var(--red)}
 
 nav.main .sr{display:none}
 @media (max-width:700px){nav.main .fl{display:none}nav.main .sr{display:inline}}
+
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:#0A0A0A;padding:8px 12px;z-index:100}.skip:focus{left:8px;top:8px;border:2px solid #0A0A0A}
+.rel-list{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px}.rel-list a{font-weight:700;border-bottom:2px solid var(--line)}.rel-list a:hover{border-color:var(--red);color:var(--red)}
